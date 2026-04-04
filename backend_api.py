@@ -58,6 +58,19 @@ groq_client = Groq(api_key=GROQ_API_KEY)
 print(f"[OK] Groq configured with model: {MODEL_NAME}", flush=True)
 
 # ══════════════════════════════════════════════════════════════
+# Health Check
+# ══════════════════════════════════════════════════════════════
+
+@app.get("/")
+def root():
+    return {
+        "status": "online",
+        "service": "ERU Admission AI Advisor",
+        "version": "1.0",
+        "endpoint": "/chat"
+    }
+
+# ══════════════════════════════════════════════════════════════
 # Prompt
 # ══════════════════════════════════════════════════════════════
 
