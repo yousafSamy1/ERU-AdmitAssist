@@ -1,4 +1,4 @@
-# 🎓 ERU Smart Admission System — AI-Powered Chatbot
+# 🎓 ERU-AdmitAssist — AI-Powered Chatbot
 
 <div align="center">
 
